@@ -28,16 +28,16 @@ selected_projects:
   limit: 3
 ---
 
-My research interests center on how neural activity represents actions, changes with learning and experience, and can be interpreted for reliable closed-loop interaction.
+I want to understand how learning changes neural representations, how those changes support flexible behavior, and what transfers when task demands or sensory feedback change.
 
-My current work uses EEG to study movement decoding, task-related neural responses, sensory feedback, and real-time brain–computer interfaces, alongside research on robust estimation and control under uncertainty. I am particularly interested in how neural representations evolve across behavioral states and learning, how well they generalize to new conditions, and how these principles can inform adaptive neural interfaces.
+My current work uses EEG to study movement-related information and responses to unexpected target changes. I also build real-time EEG interfaces and work on robust estimation and control. For doctoral research, I want to combine behavioral experiments, neural population recordings and computational models to investigate learning, including how the brain adapts when controlling a brain-machine interface.
 
 I earned my M.S. in Computer Science at UC Santa Barbara, where I studied eye-tracking behavior and calibration during mixed-reality locomotion with Prof. Tobias Höllerer and Prof. Michael Beyeler. My background in electrical engineering and computer science provides the quantitative foundation I now hope to combine with deeper experimental and systems neuroscience training.
 
 ### Research questions
 
-**How are actions, task structure, and behavioral strategies represented in neural population activity, and how do these representations change through learning and experience?**
+**How does learning change neural population representations, and how do those changes relate to improvements in behavior?**
 
-**Which aspects of these neural representations remain stable enough to generalize across behavioral states, contexts, sessions, and individuals?**
+**Which aspects of learned representations transfer across changes in task context or sensory feedback, and which require further adaptation?**
 
-**How can neural interfaces use these representations—and recognize when they change—to support reliable closed-loop interaction without disrupting the user’s own learning?**
+**How does decoder adaptation influence BMI learning, and can computational models distinguish explanations for the resulting neural and behavioral changes?**

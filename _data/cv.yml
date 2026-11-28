@@ -63,7 +63,7 @@ cv:
           - Built a four-channel BioAmp/MG24 EEG system, a custom electrode cap, and photodiode timing tools.
           - Tested CCA decoding with one and four targets. Used recorded EEG to tune window length, harmonics, and
             decision thresholds.
-          - Integrated live CCA decoding with a C++/OpenGL maze and tested the pipeline end to end.
+          - Integrated live CCA decoding with a C++/OpenGL maze-navigation interface; tested end to end.
       - company: EEG Responses to Peripheral Electrical Stimulation
         position: Research Collaboration
         start_date: 2026
@@ -91,8 +91,8 @@ cv:
         url: /projects/eyetts_for_mobile_mr/
         summary: "Advisor: Prof. Tobias Höllerer; co-advisor: Prof. Michael Beyeler."
         highlights:
-          - Built a Magic Leap 1 eye-tracking study and a Python pipeline for calibration and analysis during
-            mixed-reality locomotion.
+          - Designed a mixed-reality eye-tracking experiment with human participants using Magic Leap 1, developed
+            calibration tools, and built a Python analysis pipeline.
           - Analysed gaze error and timing during target, head, and body movement. First author on two poster
             papers.
       - company: Mobile Research Lab, IIT Kharagpur
