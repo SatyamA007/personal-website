@@ -42,6 +42,7 @@ design:
     space_between_columns: 0.3cm
     short_second_row: false
   templates:
+    date_range: "START_DATE - END_DATE"
     footer: "NAME | PAGE_NUMBER / TOTAL_PAGES"
     education_entry:
       main_column: |-

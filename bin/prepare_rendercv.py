@@ -34,7 +34,7 @@ def compact_date_range(entry):
         return month.strftime("%b %Y" if include_year else "%b")
 
     same_year = len(start) >= 7 and len(end) >= 7 and start[:4] == end[:4]
-    return f"{display(start, not same_year)}–{display(end)}"
+    return f"{display(start, not same_year)}-{display(end)}"
 
 
 def prepare_cv(source, website):
@@ -68,7 +68,7 @@ def prepare_cv(source, website):
                 entry["company"] = entry.pop("institution")
             if section == "Industry Experience":
                 entries[index] = (
-                    f"**{entry['company']}** — {entry['position']} · {compact_date_range(entry)}"
+                    f"**{entry['company']}** - {entry['position']} · {compact_date_range(entry)}"
                 )
                 continue
             if section == "Teaching":

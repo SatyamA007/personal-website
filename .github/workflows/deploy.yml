@@ -57,10 +57,14 @@ jobs:
           ruby-version: "3.3"
           bundler-cache: true
       - name: Setup Python 🐍
+        id: python
         uses: actions/setup-python@v5
         with:
           python-version: "3.13"
           cache: "pip" # caching pip dependencies
+          cache-dependency-path: |
+            requirements.txt
+            assets/rendercv/requirements.txt
       - name: Refresh Google Scholar citations
         if: github.event_name != 'pull_request'
         id: citations
@@ -98,6 +102,23 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
+      - name: Restore CV PDF for these inputs
+        id: cv-cache
+        uses: actions/cache@v4
+        with:
+          path: assets/rendercv/rendercv_output/Satyam_Awasthi_CV.pdf
+          key: cv-pdf-v1-${{ runner.os }}-${{ steps.python.outputs.python-version }}-${{ hashFiles('_data/cv.yml', '_data/classic/**', 'bin/prepare_rendercv.py', 'bin/render_cv.py', 'assets/rendercv/design.yaml', 'assets/rendercv/locale.yaml', 'assets/rendercv/settings.yaml', 'assets/rendercv/requirements.txt', '_config.yml') }}
+      - name: Generate CV PDF
+        if: steps.cv-cache.outputs.cache-hit != 'true'
+        run: |
+          python -m pip install -r assets/rendercv/requirements.txt
+          python bin/render_cv.py
+      - name: Upload generated CV
+        uses: actions/upload-artifact@v4
+        with:
+          name: CV PDF
+          path: assets/rendercv/rendercv_output/*.pdf
+          if-no-files-found: error
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick

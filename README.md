@@ -37,6 +37,19 @@ docker compose down
 - `_config.yml`: site settings.
 - `theme-examples/`: archived theme demonstrations, excluded from the published site.
 
+### Generating the CV
+
+Before Jekyll builds the site, deployment restores a PDF cached for the exact CV source and rendering inputs. An exact cache hit skips rendering. Changes to the CV, templates, rendering scripts, configuration or dependencies trigger a fresh render, as does a missing cache. A failed render stops deployment. The PDF is also available as the deployment's `CV PDF` artifact.
+
+For a local render with Python 3.12 or later:
+
+```bash
+python -m pip install -r assets/rendercv/requirements.txt
+python bin/render_cv.py
+```
+
+The separate **Render a CV** workflow is manual or reusable and provides a downloadable PDF artifact. It does not commit generated files back to the source branch.
+
 ### Pinning projects
 
 Add `pinned: true` to a project's front matter to mark its card with a star. Cards keep their original styling and `importance` order (lower values first). A pinned card stays in a horizontal row if at least 20% of its width is visible at that row's initial scroll position; otherwise, it starts another row within the same category. Unpinned cards continue in the current scrollable row. Rows regroup when the available width changes.

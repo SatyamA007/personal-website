@@ -139,7 +139,8 @@ When making changes:
 - **axe.yml** – Accessibility testing
 - **codeql.yml** – Security scanning
 - **update-citations.yml** – Automatic citation updates
-- **render-cv.yml** – CV rendering from RenderCV format
+- **deploy.yml** restores an exact-input cached CV PDF or renders it with `bin/render_cv.py` before the Jekyll build; rendering failures stop deployment.
+- **render-cv.yml** – Optional manual/reusable CV rendering with downloadable PDF artifacts; no automatic source-branch commits.
 
 ### Pre-commit Requirements
 
