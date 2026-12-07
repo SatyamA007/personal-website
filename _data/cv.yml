@@ -81,9 +81,10 @@ cv:
         url: /projects/state-dependent-robust-output-fb-mpc/
         summary: "Guidance: Dr. Johannes Köhler (Imperial College London)."
         highlights:
-          - Developing joint bounds for state-estimation and tracking errors under state-dependent uncertainty.
-          - Reduced the final observer radius by 6.68% in a synthetic bound-propagation experiment. Closed-loop
-            validation is ongoing.
+          - Derived coupled estimation and tracking-error bounds for nonlinear ROMPC with state-dependent model error
+            and measurement noise.
+          - Developed recursive-feasibility and constraint-satisfaction analysis under explicit assumptions; numerically
+            evaluated error-bound evolution for a quadrotor model.
       - company: Four Eyes Laboratory, UC Santa Barbara
         position: Graduate Researcher - EyeTTS
         start_date: 2022-01
@@ -111,22 +112,22 @@ cv:
           - Sydney Lim
           - Michael Beyeler
           - Tobias Höllerer
-        publisher: IEEE VR Workshops (VRW) (Workshop poster)
+        publisher: IEEE VR Workshops (VRW) (Conference poster paper)
         releaseDate: 2024
         doi: 10.1109/VRW62533.2024.00321
         url: https://doi.org/10.1109/VRW62533.2024.00321
-        publication_type: workshop_poster
+        publication_type: conference_poster
       - title: "EyeTTS: Evaluating and Calibrating Eye Tracking for Mixed-Reality Locomotion"
         authors:
           - Satyam Awasthi
           - Vivian Ross
           - Michael Beyeler
           - Tobias Höllerer
-        publisher: IEEE ISMAR Adjunct (Workshop poster)
+        publisher: IEEE ISMAR Adjunct (Conference poster paper)
         releaseDate: 2023
         doi: 10.1109/ISMAR-Adjunct60411.2023.00104
         url: https://doi.org/10.1109/ISMAR-Adjunct60411.2023.00104
-        publication_type: workshop_poster
+        publication_type: conference_poster
       - title: "SmartWatch for Wall Writing: Real-time Transcription of Wall Writing from Inertial Sensing"
         authors:
           - Snigdha Das
