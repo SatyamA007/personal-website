@@ -130,7 +130,7 @@ ninja.data = [{
               window.location.href = "/projects/ssvep_navigation/";
             },},{id: "projects-state-dependent-robust-output-feedback-mpc",
           title: 'State-Dependent Robust Output-Feedback MPC',
-          description: "Dynamic estimation and tracking-error bounds using a reproduced ROHMPC certificate and state-dependent disturbance envelopes.",
+          description: "Coupled estimation and tracking tubes for nonlinear MPC with state-dependent model error and measurement noise.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/state-dependent-robust-output-fb-mpc/";
             },},{id: "projects-neural-responses-to-peripheral-electrical-stimulation",
